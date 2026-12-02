@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.14.10"
       - name: Install Ruff
-        run: python -m pip install ruff==0.17.5
+        run: python -m pip install ruff==0.17.6
       - name: Lint
         run: ruff check .
       - name: Format
@@ -44,7 +44,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: home-assistant/actions/hassfest@86d4564712fa02543c808e3a693dd04f9d3f8361 # pinned from master on 2026-10-28
+      - uses: home-assistant/actions/hassfest@07f46fd2e19967768b5fd3000f91f857452b767c # 2026.11.0
 
   hacs:
     name: HACS
