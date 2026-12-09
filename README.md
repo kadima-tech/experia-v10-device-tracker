@@ -108,7 +108,7 @@ ruff format --check .
 pytest
 ```
 
-The tests run on Python 3.14.10 with `pytest-homeassistant` 2026.11.3, which installs Home Assistant 2026.11.3. Router HTTP is replaced with scripted responses, including all three firmware variants. Nothing in the test suite contacts a router.
+The tests run on Python 3.14.11 with `pytest-homeassistant` 2026.11.3, which installs Home Assistant 2026.11.3. Router HTTP is replaced with scripted responses, including all three firmware variants. Nothing in the test suite contacts a router.
 
 CI runs Ruff, pytest, [hassfest](https://github.com/home-assistant/actions), and [HACS validation](https://github.com/hacs/action).
 
