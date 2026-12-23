@@ -1,6 +1,6 @@
-# pytest-homeassistant 2026.12.1 installs Home Assistant 2026.12.1.
-# That is the newest stable core release published before 2026-12-09T08:52:00Z.
-# Home Assistant 2026.12.2 was published to PyPI at 2026-12-10T20:50:22Z.
-pytest-homeassistant==2026.12.1
-# ruff 0.17.7 was published to PyPI at 2026-12-10T16:21:38Z, after the cutoff.
-ruff==0.17.6
+# pytest-homeassistant 2026.12.2 installs Home Assistant 2026.12.2.
+# That is the newest stable core release published before 2026-12-16T08:50:00Z.
+# Home Assistant 2026.12.3 was published to PyPI at 2026-12-19T21:46:35Z.
+pytest-homeassistant==2026.12.2
+# ruff 0.17.8 was published to PyPI at 2026-12-17T17:06:41Z, after the cutoff.
+ruff==0.17.7
