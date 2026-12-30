@@ -1,8 +1,11 @@
 # Fully pinned test environment for scheduled CI.
-# Generated on Python 3.14.11 with packages uploaded before 2026-12-16T08:50:00Z.
-# Home Assistant 2026.12.2 and pytest-homeassistant 2026.12.2 keep their own exact pins.
-# habluetooth 10.0.0 (PyPI 2026-12-20T23:27:45Z) removed habluetooth.util.recover_adapter,
-# which pytest-homeassistant 2026.12.2 still patches. 9.0.0 is the newest eligible release.
+# Generated on Python 3.14.11 with packages uploaded before 2026-12-23T08:51:00Z.
+# Home Assistant 2026.12.3 and pytest-homeassistant 2026.12.3 keep their own exact pins.
+# habluetooth 10.0.0 (PyPI 2026-12-20T23:27:45Z) and 10.0.1 (PyPI 2026-12-21T01:07:39Z)
+# removed habluetooth.util.recover_adapter, which pytest-homeassistant 2026.12.3 still
+# patches. 9.0.0 is the newest release the test harness can import.
+# Pygments 2.21.1 was uploaded to PyPI at 2026-12-22T15:21:59Z, but the GitHub
+# release was published at 2026-12-23T09:00:49Z, after the cutoff. Hold 2.21.0.
 
 acme==5.7.0
 aiodns==4.0.4
@@ -30,8 +33,8 @@ bleak-retry-connector==4.7.1
 bluetooth-adapters==2.4.0
 bluetooth-auto-recovery==1.7.2
 bluetooth-data-tools==1.29.24
-boto3==1.45.1
-botocore==1.45.1
+boto3==1.45.7
+botocore==1.45.7
 btsocket==0.3.1
 certifi==2026.11.20
 cffi==2.1.1
@@ -50,7 +53,7 @@ grpcio==1.86.1
 h11==0.16.0
 habluetooth==9.0.0
 hass-nabucasa==2.9.1
-homeassistant==2026.12.2
+homeassistant==2026.12.3
 home-assistant-bluetooth==2.0.0
 httpcore==1.0.9
 httpcore2==2.14.0
@@ -92,19 +95,19 @@ pytest==9.2.0
 pytest-aiohttp==1.1.1
 pytest-asyncio==1.5.0
 pytest_freezer==0.4.9
-pytest-homeassistant==2026.12.2
+pytest-homeassistant==2026.12.3
 pytest-socket==0.8.1
 pytest-xdist==3.8.0
 python-dateutil==4.0.0
 python-slugify==9.2.0
 pytz==2026.6
 PyYAML==6.0.3
-regex==2026.12.10
+regex==2026.12.19
 requests==2.34.2
 requests-mock==1.12.1
 respx==0.23.1
-ruff==0.17.7
-s3transfer==0.19.4
+ruff==0.17.8
+s3transfer==0.19.5
 securetar==2026.10.0
 sentence_stream==1.4.0
 snitun==0.47.0
